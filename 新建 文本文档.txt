@@ -1,0 +1,9 @@
+// 先清空该按钮上所有旧的点击事件
+this.button_4.removeAllEventListeners("click");
+// 再绑定当前场景的新功能
+
+
+// 隐藏视频时同时暂停播放，避免后台出声
+if(this.instance_1._element){
+    this.instance_1._element.pause();
+}
