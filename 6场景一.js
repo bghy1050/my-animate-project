@@ -3,9 +3,9 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"6场景一_atlas_1", frames: [[1690,511,342,148],[1690,661,342,148],[1690,811,342,148],[1690,961,342,148],[1026,1476,342,148],[1370,1476,342,148],[1026,1626,342,148],[1370,1626,342,148],[0,1734,342,148],[344,1734,342,148],[688,1776,342,148],[1026,1113,803,137],[1026,1252,801,110],[1026,1364,732,110],[0,0,1024,576],[1026,0,941,509],[0,578,1024,576],[0,1156,1024,576],[1026,511,662,600]]},
+		{name:"6场景一_atlas_1", frames: [[0,0,1600,1535]]},
 		{name:"6场景一_atlas_2", frames: [[948,950,1024,576],[0,0,946,1534],[948,0,948,948]]},
-		{name:"6场景一_atlas_3", frames: [[0,0,1600,1535]]}
+		{name:"6场景一_atlas_3", frames: [[1690,511,342,148],[1690,661,342,148],[1690,811,342,148],[1690,961,342,148],[1026,1476,342,148],[1370,1476,342,148],[1026,1626,342,148],[1370,1626,342,148],[0,1734,342,148],[344,1734,342,148],[688,1776,342,148],[1026,1113,803,137],[1026,1252,801,110],[1026,1364,732,110],[0,0,1024,576],[1026,0,941,509],[0,578,1024,576],[0,1156,1024,576],[1026,511,662,600]]}
 ];
 
 
@@ -29,99 +29,99 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_872 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_14 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_871 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_13 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_870 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_12 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_869 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_11 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_868 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_10 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_867 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_9 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_866 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_8 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_865 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_7 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_864 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_6 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_863 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_5 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_862 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_4 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_861 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_3 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_860 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_2 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_859 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+(lib.CachedBmp_1 = function() {
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
@@ -135,7 +135,7 @@ lib.ssMetadata = [
 
 
 (lib.纸魂秘录剧本杀AI绘画提示词生成33 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
@@ -148,7 +148,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2732,1534);
 
 
 (lib.未标题1 = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
@@ -168,7 +168,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2732,1534);
 
 
 (lib.男生角色陆远立绘素材2 = function() {
-	this.initialize(ss["6场景一_atlas_3"]);
+	this.initialize(ss["6场景一_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
@@ -181,14 +181,14 @@ p.nominalBounds = new cjs.Rectangle(0,0,2732,1534);
 
 
 (lib.场景1A = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.场景1B = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
@@ -207,7 +207,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2560,1440);
 
 
 (lib.OIPC = function() {
-	this.initialize(ss["6场景一_atlas_1"]);
+	this.initialize(ss["6场景一_atlas_3"]);
 	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
@@ -278,13 +278,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// 图层_1
-	this.instance = new lib.CachedBmp_870();
+	this.instance = new lib.CachedBmp_12();
 	this.instance.setTransform(-85.35,-36.95,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_871();
+	this.instance_1 = new lib.CachedBmp_13();
 	this.instance_1.setTransform(-85.35,-36.95,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_872();
+	this.instance_2 = new lib.CachedBmp_14();
 	this.instance_2.setTransform(-85.35,-36.95,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},170).to({state:[{t:this.instance_2}]},318).to({state:[{t:this.instance_2}]},70).to({state:[]},1).wait(141));
@@ -599,28 +599,28 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// 图层_2
-	this.instance = new lib.CachedBmp_862();
+	this.instance = new lib.CachedBmp_4();
 	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_863();
+	this.instance_1 = new lib.CachedBmp_5();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_864();
+	this.instance_2 = new lib.CachedBmp_6();
 	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_865();
+	this.instance_3 = new lib.CachedBmp_7();
 	this.instance_3.setTransform(0,0,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_866();
+	this.instance_4 = new lib.CachedBmp_8();
 	this.instance_4.setTransform(0,0,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_867();
+	this.instance_5 = new lib.CachedBmp_9();
 	this.instance_5.setTransform(0,0,0.5,0.5);
 
-	this.instance_6 = new lib.CachedBmp_868();
+	this.instance_6 = new lib.CachedBmp_10();
 	this.instance_6.setTransform(0,0,0.5,0.5);
 
-	this.instance_7 = new lib.CachedBmp_869();
+	this.instance_7 = new lib.CachedBmp_11();
 	this.instance_7.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance}]},78).to({state:[]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},78).to({state:[]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},78).to({state:[]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance_1}]},79).to({state:[{t:this.instance_1}]},79).to({state:[]},1).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},79).to({state:[{t:this.instance_3}]},80).to({state:[{t:this.instance_4}]},80).to({state:[{t:this.instance_5}]},80).to({state:[{t:this.instance_5}]},79).to({state:[]},1).to({state:[{t:this.instance_5}]},1).to({state:[{t:this.instance_6}]},79).to({state:[{t:this.instance_7}]},80).wait(161));
@@ -741,28 +741,28 @@ if (reversed == null) { reversed = false; }
 	this.instance.setTransform(0,0,0.5074,0.5074);
 
 	this.shape = new cjs.Shape();
-	var sprImg_shape = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_1"],16);
+	var sprImg_shape = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_3"],16);
 	sprImg_shape.onload = function(){
 		this.shape.graphics.bf(sprImg_shape, null, new cjs.Matrix2D(0.565,0,0,0.565,-289.4,-161.8)).s().p("A5LMFQhGgBg8gcIgBgEIgDgDIgCgCQgFgCgFAAQAAgBAAAAQAAgBgBgBQAAAAAAAAQAAgBgBAAIgDgDIgDgCQgEgCgGAAIgFgGIgFgGIgCgEIgEgBIgBgGQgCgDgDgCIgKgIIgDgCQAAAAAAgBQgBAAgBAAQAAAAgBAAQAAgBgBAAQgCgJgIgFQgEgDgDgGIgFgLQgcgdgMgsQgNgqgPgmQgSgIgRgFQglgMgegOIgBgFIgDgCIgDgCQgEgCgGAAQAAgBAAAAQAAgBAAAAQAAgBgBgBQAAAAgBgBQgEgGgKgDIgCgCQgBAAAAAAQAAgBgBAAQgBAAAAAAQgBAAgBAAIgBgFQgFgGgKgDIgCgCIgEgBIgFgGIgCgDQgKgCgLAAIAAgGQAAgBAAAAQAAgBgBAAQAAgBAAAAQAAAAgBgBQgEgCgGAAQADgDABgDQACgFgCgFIgCgCQgBAAAAgBQAAAAgBgBQAAAAAAgBQAAAAAAgBQgBAAAAAAQgBAAAAAAQgBgBAAAAQAAAAgBgBIgJgGQgHgDAAgMQAAgDgCgDIgFgBQgEgBAAgDQABgMgJgCQAAAAAAAAQAAgBAAAAQgBAAAAgBQAAAAAAgBIAAgGIgEgBIgCgDQgBAAAAAAQAAgBgBAAQgBAAAAAAQgBgBgBAAIAAgFIgBgFIgDgCQAAAAAAgBQgBAAAAgBQAAAAAAgBQAAAAAAgBIAAgGQgBAAgBAAQAAAAgBAAQAAAAgBgBQAAAAgBgBIgDgCQAAgBAAAAQgBAAAAgBQAAAAgBAAQgBAAAAAAQgXg7gOg9Qg5kDBpi5QAAAAABAAQABAAAAAAQABAAAAAAQABgBAAAAIADgDIADgDIABgEIAAgGQADgDADAAQAJgCgBgMIABgBQABAAAAgBQABAAAAgBQAAAAAAgBQAAAAAAgBIAFgBQADgCAAgDQAAgMAIgCIACgBQABgBAAAAQABAAAAgBQABAAAAAAQABAAAAAAIABgFIAFgGQAGgDAEgEIADgDQAAAAABgBQAAAAABAAQAAAAABAAQABgBAAAAIABgFQACgDADgCIAKgIIADgDIAEgBQADgGAEgCQAJgEAFgGQAEgFADgGIAFgBIANgJIADgCQAAAAABgBQAAAAAAgBQABAAAAgBQAAAAAAgBIAhgNIBVgmQANgsAQgpQAPgnAYgdIABgFIAEgHIAIgJIADgDIABgEQADAAACgBQADgCACgDIAIgJIADgDQABAAAAgBQAAAAAAgBQABgBAAAAQAAgBAAgBIAKgGIAMgKIAGgHIAFgBIAMgJIAEgCIABgEQAGAAAEgCQA5ghBQgKQY8ACY8AGQBiABA2AvQAHAFAJAEQAEADAEAFIAFAGIAFABQADABACAEIAIAJIADADQAAABABAAQAAAAAAABQAAAAAAABQAAAAAAABQADAAADACIAFAEIAHAKIAEACIABAFQAJABADAKQACAGAEACQAIADgDAMIAEABIACADIAFABQAPAhAOAnQAJAXABAjIAyAQQAtAOAjAbIAFABIANAJIADADQABAAAAABQAAAAAAAAQABABAAABQAAAAAAABQAGAFAJAEQAFACAEAEQAEAFAGACQAAADABACQACAEADACIAKAIIACADQABAAAAABQAAAAABAAQAAAAABAAQABAAAAAAQAAABAAABQABAAAAABQAAAAAAABQAAAAABAAQAEAFABADQACALAIACQADAAADADIABADQAJACABAMQAAADAEAFQACADAAAGQABAAAAABQABAAABAAQAAAAABAAQAAABAAAAIADADIADACQAAABABAAQAAAAAAABQAAAAAAABQAAABAAAAIAAAGIAEABIADADQABABAAAAQABAAAAABQABAAAAAAQABAAABAAQAWA2APA3QBBD0hbDHQgBAAgBABQAAAAgBAAQAAAAgBABQAAAAAAAAIgDADIgEABIAAAGQAAABAAABQAAAAgBABQAAAAAAAAQAAABgBAAIgDADIgBAEIAAAGQAAAAgBAAQgBAAAAAAQgBAAAAABQgBAAAAAAIgDADIgDADQAAABAAAAQgBAAAAABQAAAAAAABQAAAAAAABIAAAGQgBAAAAAAQgBAAgBAAQAAAAgBABQAAAAgBAAIgCADIgDADQgBAAAAABQAAAAAAABQAAAAgBABQAAABAAAAIAAAGIgEABIgCADQgBAAAAABQgBAAAAAAQgBAAAAAAQgBAAgBAAQAAAGgDAEIgHAJIgDACQAAABAAAAQgBABAAAAQgBAAAAAAQgBAAgBAAIgBAFQgBAEgEACQgFADgEAFIgDACIgEABQAAABAAABQAAAAgBABQAAABAAAAQgBABAAAAIgIAIIgIAKIgFAGIgLAHQgHAEgFAGIgFAGIgFABIgNAIIgDADQgBAAAAABQAAAAAAABQAAABgBAAQAAABAAAAQgWAEgPAHQgnASglAQQgOAqgSApIgeBMIgGAFIgGAFIgDACQgBABAAAAQAAABgBABQAAAAAAABQAAAAAAABQgKACgGAEQgFAEgBAMQgBADgFADQgDAGgFACQgJAEgGAFIgFAGQAAABAAAAQAAABgBAAQAAABAAAAQgBABAAAAQgFAGgJADIgDABQgEACgGAAQAAABAAABQAAABAAAAQAAABAAAAQgBABAAAAIgDADIgBAEQg4AahLABQqeAEqeAAQuoAAuqgIg")
 	}.bind(this);
 	this.shape.setTransform(259.9135,145.2583);
 
 	this.shape_1 = new cjs.Shape();
-	var sprImg_shape_1 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_1"],16);
+	var sprImg_shape_1 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_3"],16);
 	sprImg_shape_1.onload = function(){
 		this.shape_1.graphics.bf(sprImg_shape_1, null, new cjs.Matrix2D(0.507,0,0,0.507,-259.8,-146.1)).s().p("EgolAW1IAAgCUAolAACAomgACIAAACgEgolgWyIAAgCMBRLAAAIAAACUgomgACgolAACg")
 	}.bind(this);
 	this.shape_1.setTransform(259.775,146.125);
 
 	this.shape_2 = new cjs.Shape();
-	var sprImg_shape_2 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_1"],16);
+	var sprImg_shape_2 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_3"],16);
 	sprImg_shape_2.onload = function(){
 		this.shape_2.graphics.bf(sprImg_shape_2, null, new cjs.Matrix2D(0.495,0,0,0.495,-253.5,-141.7)).s().p("A2CKlQg+gBg0gYIgBgEIgDgCIgCgCQgEgCgFAAQAAgBAAAAQAAgBAAAAQgBgBAAAAQAAAAAAgBIgDgCIgDgCQgDgCgFAAIgFgFIgEgFIgCgEIgEAAIAAgGIgFgEIgIgHIgDgCQAAAAgBAAQAAgBgBAAQAAAAgBAAQAAAAgBAAQgBgIgHgFQgEgCgCgFIgFgKQgYgagLgmQgLglgNghQgQgHgPgFQgggKgbgNIgBgEIgCgCIgDgBQgEgDgEAAIgCgDQgEgGgJgCIgBgCQgBAAAAAAQgBgBAAAAQgBAAgBAAQAAAAgBAAIAAgEQgFgGgIgDIgDgBIgDgBQgDgCgBgDIgCgDQgJgCgKAAIAAgFQAAgBAAAAQAAgBAAAAQgBAAAAAAQAAgBAAAAQgEgCgFAAQADgCABgEQABgEgCgEIgBgCQgBAAAAAAQgBgBAAAAQAAgBAAAAQAAgBAAAAQgBAAgBAAQAAAAgBgBQAAAAAAAAQgBAAAAgBQgDgEgEgBQgHgDABgLQAAgCgDgCIgEgBQgDgCAAgCQABgLgIgCQAAAAAAAAQgBAAAAAAQAAgBAAAAQAAgBAAAAIAAgGIgDgBIgDgBQAAgBgBAAQAAAAAAgBQgBAAAAAAQgBAAAAAAIAAgFIgBgEIgDgCIgBgEIAAgFQgBAAgBAAQAAAAgBAAQAAAAgBgBQAAAAAAAAIgDgDQAAAAgBAAQAAgBAAAAQgBAAAAAAQgBAAAAAAQgUg0gMg1QgyjiBcijIAEgBIACgCIACgDIABgEIAAgEQADgDADgBQAIgBgBgLIABgBQAAAAAAAAQABgBAAAAQAAgBAAAAQABgBAAAAIAEgBQADgCAAgCQgBgLAIgCIABgBQAAAAABgBQAAAAABAAQAAAAABgBQAAAAABAAIABgEIAEgFQAFgCADgEIADgDQAAAAABAAQAAgBABAAQAAAAABAAQAAAAABAAIABgEQABgEADgBIAJgHIACgDQAAAAAAgBQABAAAAAAQABAAAAAAQABAAABAAQACgFAEgBQAIgEAFgFIAGgKIAEgBIALgIIADgCQAAAAAAAAQAAgBABAAQAAgBAAAAQAAgBAAAAIAdgMIBLghQAMgmANgkQANgiAWgaIABgFIADgFIAHgIIACgDIABgDQABAAAAAAQABAAAAAAQABAAABgBQAAAAABAAQADgCABgDIAHgIIADgCIABgEIAKgGIAKgJIAFgFIAEgBIALgIIAEgCIABgEQAFAAADgBQAygdBGgJQV2ACV2AFQBWABAwApQAFAEAIAEQAEACADAFIAFAFIAEABQADABACADIAHAJIACACQAAAAAAABQAAAAABAAQAAABAAAAQAAABAAAAQABAAAAAAQABAAABABQAAAAABAAQAAAAABABQADABACADIAGAIIADACIABAEQAIACADAIQABAFAEACQAHADgDAKIAEABIACADIADABQAOAdANAiQAHAUABAfIAsANQAoANAeAYIAFAAIALAIIACADQAAAAABAAQAAAAAAABQAAAAAAABQABABAAAAIAOAJQAEABADAEIAJAGQAAABAAAAQAAABAAABQAAAAAAAAQABABAAAAQABADADADIAJAGIACADQAAAAAAAAQAAABABAAQAAAAABAAQAAAAABAAQAAABAAAAQAAABAAAAQABABAAAAQAAAAABAAQADAFABACQACAKAHABQADABADADIAAACQAIACABAKQAAADADAEQACADAAAGQAAAAABAAQABAAAAAAQABAAAAAAQABABAAAAIACACIADACQAAABAAAAQAAAAABABQAAAAAAABQAAABAAAAIAAAFIAEABIACADQAAAAABAAQAAABABAAQAAAAABAAQAAAAABAAQATAvANAxQA6DWhQCuQgBAAgBAAQAAAAgBAAQAAABAAAAQgBAAAAABIgCACIgEABIAAAFQAAABAAAAQAAABAAAAQgBABAAAAQAAABAAAAIgDACIgBAEIAAAFQgBAAAAAAQgBAAAAAAQgBAAAAABQgBAAAAAAIgCADIgDADIgBACIAAAGIgEABIgCACIgCADQgBAAAAABQAAAAgBABQAAAAAAABQAAABAAAAIAAAFIgDABIgDACQAAABgBAAQAAAAgBAAQAAABgBAAQAAAAAAAAQAAAEgDAEIgGAIIgDACIgEABIAAAFQgBADgEACQgFADgDAEIgDACIgDABQAAABgBAAQAAABAAAAQAAABAAAAQgBABAAAAIgHAHIgHAJIgEAFQgFACgEAEQgHAEgEAFIgFAFIgEABIgLAIIgDABQgBABAAAAQAAABgBAAQAAABAAABQAAAAAAABQgTADgNAGIhDAeQgMAlgQAkIgaBCIgFAFIgGAEIgCACQgBAAAAABQAAAAgBABQAAAAAAABQAAAAAAABQgIACgGADQgEAEgBAKQgBADgFACQgCAGgEABQgIAEgFAEIgFAFQAAABgBAAQAAABAAABQAAAAAAAAQgBABAAAAQgEAFgIADIgCABQgEACgFAAQAAABAAAAQAAABAAAAQgBABAAAAQAAABAAAAIgDACIgBAEQgwAXhCABQo6ADo6AAQtFAAtGgHg")
 	}.bind(this);
 	this.shape_2.setTransform(259.947,145.372);
 
 	this.shape_3 = new cjs.Shape();
-	var sprImg_shape_3 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_1"],16);
+	var sprImg_shape_3 = cjs.SpriteSheetUtils.extractFrame(ss["6场景一_atlas_3"],16);
 	sprImg_shape_3.onload = function(){
 		this.shape_3.graphics.bf(sprImg_shape_3, null, new cjs.Matrix2D(0.481,0,0,0.481,-246.4,-138.6)).s().p("EgmfAVqIAAgCUAmfAACAmggACIAAACgEgmfgVnIAAgCMBM/AAAIAAACUgmggACgmfAACg")
 	}.bind(this);
@@ -1082,16 +1082,16 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(19).call(this.frame_19).wait(16).call(this.frame_35).wait(15).call(this.frame_50).wait(62).call(this.frame_112).wait(13).call(this.frame_125).wait(67).call(this.frame_192).wait(81).call(this.frame_273).wait(18).call(this.frame_291).wait(62).call(this.frame_353).wait(15).call(this.frame_368).wait(65).call(this.frame_433).wait(24).call(this.frame_457).wait(56).call(this.frame_513).wait(15).call(this.frame_528).wait(96).call(this.frame_624).wait(35).call(this.frame_659).wait(1).call(this.frame_660).wait(19).call(this.frame_679).wait(18).call(this.frame_697).wait(55).call(this.frame_752).wait(80).call(this.frame_832).wait(80).call(this.frame_912).wait(16).call(this.frame_928).wait(65).call(this.frame_993).wait(16).call(this.frame_1009).wait(64).call(this.frame_1073).wait(13).call(this.frame_1086).wait(67).call(this.frame_1153).wait(13).call(this.frame_1166).wait(49).call(this.frame_1215).wait(13).call(this.frame_1228).wait(5).call(this.frame_1233).wait(15).call(this.frame_1248).wait(64).call(this.frame_1312).wait(1).call(this.frame_1313).wait(80).call(this.frame_1393).wait(80).call(this.frame_1473).wait(18).call(this.frame_1491).wait(62).call(this.frame_1553).wait(16).call(this.frame_1569).wait(64).call(this.frame_1633).wait(12).call(this.frame_1645).wait(50).call(this.frame_1695).wait(16).call(this.frame_1711).wait(94));
 
 	// 图层_27
-	this.instance = new lib.CachedBmp_859();
+	this.instance = new lib.CachedBmp_1();
 	this.instance.setTransform(1486.85,89.85,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_860();
+	this.instance_1 = new lib.CachedBmp_2();
 	this.instance_1.setTransform(1469.3,89.85,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance}]},660).to({state:[{t:this.instance_1}]},578).wait(567));
 
 	// 图层_26
-	this.instance_2 = new lib.CachedBmp_861();
+	this.instance_2 = new lib.CachedBmp_3();
 	this.instance_2.setTransform(1469.3,30.65,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(1805));
@@ -1333,42 +1333,42 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/下一步_.png?1783187331822", id:"下一步"},
-		{src:"images/_1111.png?1783187331822", id:"_1111"},
-		{src:"images/场景1.png?1783187331822", id:"场景1"},
-		{src:"images/jimeng202604143004保持角色形象不变人物呈现大笑神态双手举起纯色背景.png?1783187331822", id:"jimeng202604143004保持角色形象不变人物呈现大笑神态双手举起纯色背景"},
-		{src:"images/jimeng202604146974保持角色形象不变人物呈现微笑神态手持平板电脑纯色背景.png?1783187331822", id:"jimeng202604146974保持角色形象不变人物呈现微笑神态手持平板电脑纯色背景"},
-		{src:"images/6场景一_atlas_1.png?1783187331758", id:"6场景一_atlas_1"},
-		{src:"images/6场景一_atlas_2.png?1783187331758", id:"6场景一_atlas_2"},
-		{src:"images/6场景一_atlas_3.png?1783187331758", id:"6场景一_atlas_3"},
-		{src:"sounds/看来要进林子里找原料了_.mp3?1783187331822", id:"看来要进林子里找原料了"},
-		{src:"sounds/不好是鼠群_.mp3?1783187331822", id:"不好是鼠群"},
-		{src:"sounds/小图标_.mp3?1783187331822", id:"小图标"},
-		{src:"sounds/我们一定要小心_.mp3?1783187331822", id:"我们一定要小心"},
-		{src:"sounds/大按钮按下_.mp3?1783187331822", id:"大按钮按下"},
-		{src:"sounds/大按钮_.mp3?1783187331822", id:"大按钮"},
-		{src:"sounds/大按钮mp3复制.mp3?1783187331822", id:"大按钮mp3复制"},
-		{src:"sounds/木牌底座弹开泛黄古籍一角露出瞬间窜出几只黑影叼起书页_.mp3?1783187331822", id:"木牌底座弹开泛黄古籍一角露出瞬间窜出几只黑影叼起书页"},
-		{src:"sounds/是宣纸传承的根本_.mp3?1783187331822", id:"是宣纸传承的根本"},
-		{src:"sounds/居然是暗藏的地图_.mp3?1783187331822", id:"居然是暗藏的地图"},
-		{src:"sounds/先来找找线索_.mp3?1783187331822", id:"先来找找线索"},
-		{src:"sounds/ImRRfq15JD4.mp3?1783187331822", id:"ImRRfq15JD4"},
-		{src:"sounds/PalaceMemoriesSENS1.mp3?1783187331822", id:"PalaceMemoriesSENS1"},
-		{src:"sounds/关闭_.mp3?1783187331822", id:"关闭"},
-		{src:"sounds/好古老的地图_.mp3?1783187331822", id:"好古老的地图"},
-		{src:"sounds/云章阁的立阁之本_.mp3?1783187331822", id:"云章阁的立阁之本"},
-		{src:"sounds/人物登场_.mp3?1783187331822", id:"人物登场"},
-		{src:"sounds/古法宣纸仅有的两种原料_.mp3?1783187331822", id:"古法宣纸仅有的两种原料"},
-		{src:"sounds/对话_.mp3?1783187331822", id:"对话"},
-		{src:"sounds/对话mp3复制.mp3?1783187331822", id:"对话mp3复制"},
-		{src:"sounds/对话mp3复制2.mp3?1783187331822", id:"对话mp3复制2"},
-		{src:"sounds/对话mp3复制3.mp3?1783187331822", id:"对话mp3复制3"},
-		{src:"sounds/必须把它拿回来2.mp3?1783187331822", id:"必须把它拿回来2"},
-		{src:"sounds/快追它们跑向阁外稻田了_.mp3?1783187331822", id:"快追它们跑向阁外稻田了"},
-		{src:"sounds/要选哪个呢_.mp3?1783187331822", id:"要选哪个呢"},
-		{src:"sounds/要不试试这个_.mp3?1783187331822", id:"要不试试这个"},
-		{src:"sounds/该做出选择了_.mp3?1783187331822", id:"该做出选择了"},
-		{src:"sounds/这就是百年老阁_.mp3?1783187331822", id:"这就是百年老阁"}
+		{src:"images/下一步_.png", id:"下一步"},
+		{src:"images/_1111.png", id:"_1111"},
+		{src:"images/场景1.png", id:"场景1"},
+		{src:"images/jimeng202604143004保持角色形象不变人物呈现大笑神态双手举起纯色背景.png", id:"jimeng202604143004保持角色形象不变人物呈现大笑神态双手举起纯色背景"},
+		{src:"images/jimeng202604146974保持角色形象不变人物呈现微笑神态手持平板电脑纯色背景.png", id:"jimeng202604146974保持角色形象不变人物呈现微笑神态手持平板电脑纯色背景"},
+		{src:"images/6场景一_atlas_1.png", id:"6场景一_atlas_1"},
+		{src:"images/6场景一_atlas_2.png", id:"6场景一_atlas_2"},
+		{src:"images/6场景一_atlas_3.png", id:"6场景一_atlas_3"},
+		{src:"sounds/看来要进林子里找原料了_.mp3", id:"看来要进林子里找原料了"},
+		{src:"sounds/不好是鼠群_.mp3", id:"不好是鼠群"},
+		{src:"sounds/小图标_.mp3", id:"小图标"},
+		{src:"sounds/我们一定要小心_.mp3", id:"我们一定要小心"},
+		{src:"sounds/大按钮按下_.mp3", id:"大按钮按下"},
+		{src:"sounds/大按钮_.mp3", id:"大按钮"},
+		{src:"sounds/大按钮mp3复制.mp3", id:"大按钮mp3复制"},
+		{src:"sounds/木牌底座弹开泛黄古籍一角露出瞬间窜出几只黑影叼起书页_.mp3", id:"木牌底座弹开泛黄古籍一角露出瞬间窜出几只黑影叼起书页"},
+		{src:"sounds/是宣纸传承的根本_.mp3", id:"是宣纸传承的根本"},
+		{src:"sounds/居然是暗藏的地图_.mp3", id:"居然是暗藏的地图"},
+		{src:"sounds/先来找找线索_.mp3", id:"先来找找线索"},
+		{src:"sounds/ImRRfq15JD4.mp3", id:"ImRRfq15JD4"},
+		{src:"sounds/PalaceMemoriesSENS1.mp3", id:"PalaceMemoriesSENS1"},
+		{src:"sounds/关闭_.mp3", id:"关闭"},
+		{src:"sounds/好古老的地图_.mp3", id:"好古老的地图"},
+		{src:"sounds/云章阁的立阁之本_.mp3", id:"云章阁的立阁之本"},
+		{src:"sounds/人物登场_.mp3", id:"人物登场"},
+		{src:"sounds/古法宣纸仅有的两种原料_.mp3", id:"古法宣纸仅有的两种原料"},
+		{src:"sounds/对话_.mp3", id:"对话"},
+		{src:"sounds/对话mp3复制.mp3", id:"对话mp3复制"},
+		{src:"sounds/对话mp3复制2.mp3", id:"对话mp3复制2"},
+		{src:"sounds/对话mp3复制3.mp3", id:"对话mp3复制3"},
+		{src:"sounds/必须把它拿回来2.mp3", id:"必须把它拿回来2"},
+		{src:"sounds/快追它们跑向阁外稻田了_.mp3", id:"快追它们跑向阁外稻田了"},
+		{src:"sounds/要选哪个呢_.mp3", id:"要选哪个呢"},
+		{src:"sounds/要不试试这个_.mp3", id:"要不试试这个"},
+		{src:"sounds/该做出选择了_.mp3", id:"该做出选择了"},
+		{src:"sounds/这就是百年老阁_.mp3", id:"这就是百年老阁"}
 	],
 	preloads: []
 };
